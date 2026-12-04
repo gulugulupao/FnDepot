@@ -28,25 +28,25 @@
       "is_docker": false,
       "service_port": "8097",
       "releases": {
-        "1.7.2": {
-          "changelog": "本版：办公平台反代 / 自建 DDNS 不再被拒",
-          "updated_at": "2026-11-27T09:07:50Z",
+        "1.7.7": {
+          "changelog": "@",
+          "updated_at": "2026-12-04T15:45:09Z",
           "packages": {
             "arm": {
-              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.2/fncleankernel-V1.7.2.fpk",
-              "sha256": "3c3514f899167e85de7fff42ea757f67271585f79c0bf4545b7d679f4b938434",
-              "size": 177134
+              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.7/fncleankernel-V1.7.7.fpk",
+              "sha256": "d9f6b423c369265eadf197f29c6d4282acf5e0aaa50cbc2c769bc67a97976bc3",
+              "size": 185255
             }
           }
         },
-        "1.7.1": {
-          "changelog": "本版：修复安卓飞牛 App 内置浏览器的下载问题",
-          "updated_at": "2026-11-25T14:46:34Z",
+        "1.7.6": {
+          "changelog": "@",
+          "updated_at": "2026-12-04T15:28:39Z",
           "packages": {
             "arm": {
-              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.1/fncleankernel-V1.7.1.fpk",
-              "sha256": "f20f8717ad70d862adbcdd71b2eba6c13de7ba88d141bf1abf6597a0a3e9eaea",
-              "size": 174420
+              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.6/fncleankernel-V1.7.6.fpk",
+              "sha256": "113f26558add84a3ff63b2ca556357f80afd59608e40952c8f9303a9e6cbe22b",
+              "size": 182756
             }
           }
         }
