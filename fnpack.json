@@ -28,6 +28,17 @@
       "is_docker": false,
       "service_port": "8097",
       "releases": {
+        "1.7.9": {
+          "changelog": "@",
+          "updated_at": "2026-12-06T06:27:51Z",
+          "packages": {
+            "arm": {
+              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.9/fncleankernel-V1.7.9.fpk",
+              "sha256": "2b5f309f429b088d5a290424bc3e63715c2473286b2e404a89147e2cba5cbd1d",
+              "size": 187301
+            }
+          }
+        },
         "1.7.8": {
           "changelog": "@",
           "updated_at": "2026-12-06T03:14:13Z",
@@ -36,17 +47,6 @@
               "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.8/fncleankernel-V1.7.8.fpk",
               "sha256": "267e468b10d5bd3b2174b7cc889e83dcb1bb271f200f451df91579b4c5c941fe",
               "size": 186717
-            }
-          }
-        },
-        "1.7.7": {
-          "changelog": "@",
-          "updated_at": "2026-12-04T15:45:09Z",
-          "packages": {
-            "arm": {
-              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.7/fncleankernel-V1.7.7.fpk",
-              "sha256": "d9f6b423c369265eadf197f29c6d4282acf5e0aaa50cbc2c769bc67a97976bc3",
-              "size": 185255
             }
           }
         }
