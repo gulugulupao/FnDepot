@@ -10,11 +10,11 @@
     "fncleankernel": {
       "display_name": "系统盘清理助手",
       "desc": "通用 ARM 飞牛系统盘体检与逐项清理工具，给板载 EMMC 腾空间。体检先行、逐项勾选、只清系统盘不碰数据卷，历史可查；涉及内核变更时强制刷新引导，只清缓存时跳过。",
-      "version": "1.7.7",
-      "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.7/fncleankernel-V1.7.7.fpk",
-      "sha256": "d9f6b423c369265eadf197f29c6d4282acf5e0aaa50cbc2c769bc67a97976bc3",
+      "version": "1.7.8",
+      "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.8/fncleankernel-V1.7.8.fpk",
+      "sha256": "267e468b10d5bd3b2174b7cc889e83dcb1bb271f200f451df91579b4c5c941fe",
       "size": 0.18,
-      "size_bytes": 185255,
+      "size_bytes": 186717,
       "platform": "arm",
       "categories": [
         "系统工具"
@@ -28,9 +28,20 @@
       "install_type": "root",
       "app_type": "fpk",
       "service_port": "8097",
-      "updated_at": "2026-12-04T15:45:09Z",
+      "updated_at": "2026-12-06T03:14:13Z",
       "changelog": "@",
       "releases": {
+        "1.7.8": {
+          "changelog": "@",
+          "updated_at": "2026-12-06T03:14:13Z",
+          "packages": {
+            "arm": {
+              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.8/fncleankernel-V1.7.8.fpk",
+              "sha256": "267e468b10d5bd3b2174b7cc889e83dcb1bb271f200f451df91579b4c5c941fe",
+              "size": 186717
+            }
+          }
+        },
         "1.7.7": {
           "changelog": "@",
           "updated_at": "2026-12-04T15:45:09Z",
@@ -39,17 +50,6 @@
               "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.7/fncleankernel-V1.7.7.fpk",
               "sha256": "d9f6b423c369265eadf197f29c6d4282acf5e0aaa50cbc2c769bc67a97976bc3",
               "size": 185255
-            }
-          }
-        },
-        "1.7.6": {
-          "changelog": "@",
-          "updated_at": "2026-12-04T15:28:39Z",
-          "packages": {
-            "arm": {
-              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.7.6/fncleankernel-V1.7.6.fpk",
-              "sha256": "113f26558add84a3ff63b2ca556357f80afd59608e40952c8f9303a9e6cbe22b",
-              "size": 182756
             }
           }
         }
