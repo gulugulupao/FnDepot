@@ -10,11 +10,11 @@
     "fncleankernel": {
       "display_name": "系统盘清理助手",
       "desc": "通用 ARM 飞牛系统盘体检与逐项清理工具，给板载 EMMC 腾空间。体检先行、逐项勾选、只清系统盘不碰数据卷，历史可查；涉及内核变更时强制刷新引导，只清缓存时跳过。",
-      "version": "1.8.2",
-      "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.8.2/fncleankernel-V1.8.2.fpk",
-      "sha256": "2bba7ed562673c4a6f1d00db9888267e0522a6344c8bc25e897257ebd4b9b170",
+      "version": "1.8.7",
+      "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.8.7/fncleankernel-V1.8.7.fpk",
+      "sha256": "02405574a44775b6dffe99f807f2ead30ed0025b8ee9854513ff120ef5570e98",
       "size": 0.18,
-      "size_bytes": 189645,
+      "size_bytes": 187385,
       "platform": "arm",
       "categories": [
         "系统工具"
@@ -28,28 +28,28 @@
       "install_type": "root",
       "app_type": "fpk",
       "service_port": "8097",
-      "updated_at": "2026-12-08T14:54:57Z",
+      "updated_at": "2026-12-11T13:59:52Z",
       "changelog": "@",
       "releases": {
-        "1.8.2": {
+        "1.8.7": {
           "changelog": "@",
-          "updated_at": "2026-12-08T14:54:57Z",
+          "updated_at": "2026-12-11T13:59:52Z",
           "packages": {
             "arm": {
-              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.8.2/fncleankernel-V1.8.2.fpk",
-              "sha256": "2bba7ed562673c4a6f1d00db9888267e0522a6344c8bc25e897257ebd4b9b170",
-              "size": 189645
+              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.8.7/fncleankernel-V1.8.7.fpk",
+              "sha256": "02405574a44775b6dffe99f807f2ead30ed0025b8ee9854513ff120ef5570e98",
+              "size": 187385
             }
           }
         },
-        "1.8.1": {
-          "changelog": "本版：修正 update-grub 提示与实际行为不一致",
-          "updated_at": "2026-12-07T06:18:37Z",
+        "1.8.6": {
+          "changelog": "@",
+          "updated_at": "2026-12-11T13:19:29Z",
           "packages": {
             "arm": {
-              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.8.1/fncleankernel-V1.8.1.fpk",
-              "sha256": "dd9b1d7d96b87b496804830dfd452efa23d9e25e28862b1331f82f25c47e842b",
-              "size": 187932
+              "download_url": "https://github.com/gulugulupao/fncleankernel/releases/download/v1.8.6/fncleankernel-V1.8.6.fpk",
+              "sha256": "3827585b5526f614b89da46823806cc80e2c99d63069bfb6576e29bbac354578",
+              "size": 187340
             }
           }
         }
